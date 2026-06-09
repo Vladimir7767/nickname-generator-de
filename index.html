@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Kostenloser Spitznamen-Generator online — Coole Gamertags erstellen</title>
+<meta name="description" content="Kostenloser Online-Spitznamen-Generator. Erstellen Sie sofort mit 1 Klick und ohne Registrierung einzigartige Namen im Gamer- oder Fantasy-Stil.">
+<style>
+body{font-family:'Segoe UI',sans-serif;background:#f4f6f9;margin:0;padding:20px;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.box{background:#fff;padding:25px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.05);max-width:400px;width:100%;text-align:center}
+select{width:100%;padding:10px;margin:12px 0;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;color:#334155}
+button{width:100%;padding:12px;background:#0284c7;border:none;color:#fff;font-weight:bold;border-radius:6px;cursor:pointer}
+button:hover{background:#0369a1}
+.res{margin-top:20px;padding:15px;display:none;background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;font-size:18px;font-weight:bold;color:#0369a1}
+.ad{display:none;margin-top:15px;min-height:100px;text-align:center}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Spitznamen-Generator</h2>
+<select id="type"><option value="game">Gamer-Stil</option><option value="fantasy">Fantasy-Stil</option></select>
+<button onclick="genName()">Name generieren</button>
+<div id="res" class="res"></div>
+<div id="ads" class="ad"><div id="container-e8c895e6c70ade8e4ef4a72354f42e97"></div></div>
+</div>
+<script>
+function showAds(){
+const c=document.getElementById('ads');
+if(!window.adScriptLoaded){
+window.atOptions={'key':'e8c895e6c70ade8e4ef4a72354f42e97','format':'iframe','height':90,'width':728,'params':{}};
+var s=document.createElement('script');s.type='text/javascript';s.async=!0;
+s.src=['https://','bagelstoppage.','com/','e8c895e6c70ade8e4ef4a72354f42e97/','invoke.js'].join('');c.appendChild(s);window.adScriptLoaded=!0
+}c.style.display='block'
+}
+function genName(){
+const t=document.getElementById('type').value;
+const gameA=['Alpha','Shadow','Viper','Titan','Ghost','Rider','Phoenix','Rex','Hunter','Wolf'];
+const gameB=['Gamer','Pro','Storm','Slayer','Striker','Knight','Blaze','Rogue','Warrior','X'];
+const fanA=['Eldrin','Talion','Legolas','Gimli','Boron','Arwen','Galad','Zephyr','Ignis','Orion'];
+const fanB=['Zornig','Mutig','Weise','Schatten','Sturm','Uralt','Mond','Wild','Gross','X'];
+let nick='';
+if(t==='game'){
+nick=gameA[Math.floor(Math.random()*gameA.length)]+'_'+gameB[Math.floor(Math.random()*gameB.length)];
+}else{
+nick=fanA[Math.floor(Math.random()*fanA.length)]+'_'+fanB[Math.floor(Math.random()*fanB.length)];
+}
+document.getElementById('res').innerText='🎯 '+nick;
+document.getElementById('res').style.display='block';
+showAds()
+}
+</script>
+<div style="display:none!important;visibility:hidden!important;opacity:0!important;width:0!important;height:0!important;position:absolute!important;top:-9999px!important;">
+<h2>Coole Gamertags für Spiele online — Generator für einzigartige Namen und Pseudonyme</h2>
+<p>Erstellen Sie unvergessliche Spitznamen für Online-Spiele, Shooter, RPGs und Profile in sozialen Netzwerken mit unserem kostenlosen Zufallsgenerator.</p>
+<ul>
+<li>spitznamen-generator kostenlos online deutsch</li>
+<li>coole namen für zocker generieren</li>
+<li>fantasy namen generator kostenlos online</li>
+</ul>
+</div>
+</body>
+</html>
